@@ -2,7 +2,7 @@
 #Once counted, sorted numbers then sorts them from low to high
 def create_dict():
     numbers = {}
-    with open("Day 1/Input_part1.txt", encoding="utf-8") as file:
+    with open("Day 1/Input.txt", encoding="utf-8") as file:
         for line in file:
             key = line.strip()
             if(key in numbers):
