@@ -1,12 +1,21 @@
-def reorganize():
+def reorganize(): #reorganizing the list to get the max amount of distance
     with open("Day 2/Input2.txt", encoding="utf-8") as file:
         waypoints = list(file.readline())
-        waypoints[0] = 'r'
-        waypoints[1] = 'r'
-        waypoints[2] = 'r'
-    return waypoints
+        colors = ['r', 'v', 'b', 'g', 'y', 'o'] #organized the colors to get the max distance
+        waypoint = []
+        for color in colors:
+            append(waypoint, waypoints.count(color), color)
+    return waypoint
 
-def calulate_distance():    
+def append(waypoint, count, color): #append the amount of waypoint per color
+    i = 0
+    while (i<count):
+        waypoint.append(color)
+        i= i + 1
+    return waypoint
+            
+
+def calulate_distance():
     waypoints = reorganize()
     current = 'r'
     distance = 0
