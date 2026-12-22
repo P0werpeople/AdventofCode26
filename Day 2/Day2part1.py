@@ -19,7 +19,6 @@ def calulate_distance():
                 distance = distance + ((6-colors[current]) + colors[waypoints[i]]) #Add it go to the next red then calculate added the next waypoint value
             else:
                 distance = distance + abs((colors[current] - colors[waypoints[i]])) #Calculated the distance from the values
-            print(distance)
             current = waypoints[i] # move to next waypoint
             i= i + 1 
         return distance
